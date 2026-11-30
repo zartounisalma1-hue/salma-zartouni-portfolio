@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===== HEAD ===== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Salma Zartouni | Data Science &amp; AI Engineer</title>
+  <meta name="description" content="Portfolio of Salma Zartouni — Data Science and Intelligent Systems graduate from Morocco. Projects in AI, Machine Learning, Data Analytics and Software Development.">
+  <meta name="author" content="Salma Zartouni">
+  <meta name="keywords" content="Data Science, Artificial Intelligence, Machine Learning, Python, Portfolio, Salma Zartouni">
+  <meta name="theme-color" content="#071226">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Salma Zartouni | Data Science &amp; AI Engineer">
+  <meta property="og:description" content="Data Science and Intelligent Systems graduate. Projects in AI, Machine Learning, Data Analytics and Software Development.">
+  <meta property="og:url" content="https://zartounisalma1-hue.github.io/">
+  <meta property="og:image" content="https://zartounisalma1-hue.github.io/image%20de%20salma.jpeg">
+  <link rel="canonical" href="https://zartounisalma1-hue.github.io/">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="site-header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">
+        <span class="logo-mark" aria-hidden="true">SZ</span>
+        <span>Salma Zartouni</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu" role="menubar">
+        <li role="none"><a href="#home" role="menuitem" data-en="Home" data-fr="Accueil">Home</a></li>
+        <li role="none"><a href="#about" role="menuitem" data-en="About" data-fr="À propos">About</a></li>
+        <li role="none"><a href="#skills" role="menuitem" data-en="Skills" data-fr="Compétences">Skills</a></li>
+        <li role="none"><a href="#projects" role="menuitem" data-en="Projects" data-fr="Projets">Projects</a></li>
+        <li role="none"><a href="#education" role="menuitem" data-en="Education" data-fr="Formation">Education</a></li>
+        <li role="none"><a href="#certifications" role="menuitem" data-en="Certifications" data-fr="Certifications">Certifications</a></li>
+        <li role="none"><a href="#contact" role="menuitem" data-en="Contact" data-fr="Contact">Contact</a></li>
+      </ul>
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+        <span class="lang-opt" data-lang="en">EN</span>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <span class="lang-opt" data-lang="fr">FR</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-bg-orbs" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1 id="hero-title">Hello, I'm<br><span class="gradient-text">Salma Zartouni.</span></h1>
+          <p class="hero-role"
+             data-en="Junior Data Scientist | Software Developer | AI Enthusiast"
+             data-fr="Junior Data Scientist | Développeuse Logiciel | Passionnée d'IA">Junior Data Scientist | Software Developer | AI Enthusiast</p>
+          <p class="hero-intro"
+             data-en="With a background in Software Development and Data Science, I am passionate about technology and innovation. I enjoy building software applications and exploring Artificial Intelligence solutions. My goal is to turn ideas into practical solutions that solve real-world problems."
+             data-fr="Avec une formation en Développement Logiciel et Science des Données, je suis passionnée par la technologie et l'innovation. J'aime créer des applications logicielles et explorer les solutions d'Intelligence Artificielle. Mon objectif est de transformer des idées en solutions concrètes qui résolvent des problèmes réels.">
+            With a background in Software Development and Data Science, I am passionate about technology and innovation. I enjoy building software applications and exploring Artificial Intelligence solutions. My goal is to turn ideas into practical solutions that solve real-world problems.
+          </p>
+
+          <div class="button-row">
+            <a class="btn btn-primary" href="#projects">
+              <span data-en="View My Projects" data-fr="Voir mes projets">View My Projects</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-outline" href="#contact" data-en="Get in Touch" data-fr="Me contacter">Get in Touch</a>
+          </div>
+
+          <ul class="social-links" aria-label="Social profiles">
+            <li>
+              <a href="https://github.com/zartounisalma1-hue" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/salma-zartouni-506b31385/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="assets/CV%20_%20Salma%20Zartouni.pdf"
+                 download="Salma-Zartouni-CV.pdf"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="social-pill social-pill--cv">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round"
+                     aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span data-en="Download CV" data-fr="Télécharger le CV">Download CV</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="hero-photo" id="photoFrame">
+          <div class="hero-photo-frame">
+            <img src="assets/images/image%20de%20salma.jpeg"
+                 alt="Portrait photo of Salma Zartouni"
+                 width="400" height="500"
+                 fetchpriority="high"
+                 id="profilePhoto">
+            <span class="photo-fallback" aria-hidden="true">SZ</span>
+          </div>
+          <div class="photo-badge" aria-hidden="true">
+            <span class="badge-dot"></span>
+            <span data-en="Open to opportunities" data-fr="Ouverte aux opportunités">Open to opportunities</span>
+          </div>
+        </figure>
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="Scroll to About section" data-en-label="Scroll to About section" data-fr-label="Défiler vers À propos">
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-intro reveal">
+          <p class="eyebrow" data-en="About Me" data-fr="À propos de moi">About Me</p>
+          <h2 id="about-title" data-i18n="about-title">Learning from data,<br>building with purpose</h2>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num">3+</span>
+              <span class="stat-label" data-en="Projects Built" data-fr="Projets réalisés">Projects Built</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-num">2</span>
+              <span class="stat-label" data-en="Degrees Earned" data-fr="Diplômes obtenus">Degrees Earned</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-num">5+</span>
+              <span class="stat-label" data-en="Technologies" data-fr="Technologies">Technologies</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p data-i18n="about-p1">
+            I hold a <strong>Bachelor's Degree in Data Science and Intelligent
+            Systems</strong> and a <strong>Higher Technician Certificate (BTS)
+            in Information Systems Development</strong>. This academic path
+            bridges two disciplines I am passionate about: understanding data
+            deeply and engineering software that works.
+          </p>
+          <p data-en="I am actively seeking internships, entry-level positions, and Master&#39;s opportunities where I can apply my skills in data science and AI to meaningful challenges." data-fr="Je recherche activement des stages, des postes d&#39;entrée de gamme et des opportunités de Master pour appliquer mes compétences en science des données et IA à des défis concrets.">
+            I am actively seeking internships, entry-level positions, and
+            Master's opportunities where I can apply my skills in data science
+            and AI to meaningful challenges.
+          </p>
+          <ul class="tag-list" aria-label="Professional interests">
+            <li data-en="Data Science" data-fr="Science des données">Data Science</li>
+            <li data-en="Artificial Intelligence" data-fr="Intelligence Artificielle">Artificial Intelligence</li>
+            <li data-en="Machine Learning" data-fr="Apprentissage automatique">Machine Learning</li>
+            <li data-en="Data Analytics" data-fr="Analyse de données">Data Analytics</li>
+            <li data-en="Software Development" data-fr="Développement logiciel">Software Development</li>
+            <li data-en="Intelligent Applications" data-fr="Applications intelligentes">Intelligent Applications</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-en="Technical Skills" data-fr="Compétences techniques">Technical Skills</p>
+          <h2 id="skills-title" data-en="Tools &amp; technologies I work with" data-fr="Outils et technologies que j&#39;utilise">Tools &amp; technologies I work with</h2>
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 data-en="Programming Languages" data-fr="Langages de programmation">Programming Languages</h3>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>SQL</li>
+              <li>Java</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+            </div>
+            <h3 data-en="Data Science &amp; Analytics" data-fr="Science des données &amp; Analyse">Data Science &amp; Analytics</h3>
+            <ul class="tag-list">
+              <li>Data Analysis</li>
+              <li>Data Processing</li>
+              <li>Data Cleaning</li>
+              <li>Exploratory Data Analysis</li>
+              <li>Power BI</li>
+              <li>Matplotlib</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 010 14.14M4.93 4.93a10 10 0 000 14.14"/><path d="M15.54 8.46a5 5 0 010 7.07M8.46 8.46a5 5 0 000 7.07"/></svg>
+            </div>
+            <h3 data-en="Artificial Intelligence &amp; ML" data-fr="Intelligence Artificielle &amp; ML">Artificial Intelligence &amp; ML</h3>
+            <ul class="tag-list">
+              <li>Machine Learning</li>
+              <li>Explainable AI (XAI)</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <h3 data-en="Databases" data-fr="Bases de données">Databases</h3>
+            <ul class="tag-list">
+              <li>MySQL</li>
+              <li>SQLite</li>
+              <li>SQL Server</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h3 data-en="Web Development" data-fr="Développement web">Web Development</h3>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+              <li>Bootstrap</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <h3 data-en="Data Visualization" data-fr="Visualisation de données">Data Visualization</h3>
+            <ul class="tag-list">
+              <li>Power BI</li>
+              <li>Matplotlib</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-en="Featured Projects" data-fr="Projets en vedette">Featured Projects</p>
+          <h2 id="projects-title" data-en="Software, data &amp; AI work" data-fr="Travaux en logiciel, données &amp; IA">Software, data &amp; AI work</h2>
+          <p class="section-desc" data-en="A selection of projects that demonstrate my technical range — from AI-powered financial analysis to data-driven recruitment insights." data-fr="Une sélection de projets illustrant mon étendue technique — de l'analyse financière pilotée par l'IA aux insights sur le marché de l'emploi.">A selection of projects that demonstrate my technical range — from AI-powered financial analysis to data-driven recruitment insights.</p>
+        </div>
+
+        <div class="projects-list">
+
+          <!-- Project 1 — TradeMind AI -->
+          <article class="project-card reveal" aria-labelledby="proj1-title">
+            <div class="project-visual" aria-hidden="true">
+              <svg class="project-art" viewBox="0 0 480 160">
+                <defs>
+                  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#22d3ee" stop-opacity=".15"/>
+                    <stop offset="100%" stop-color="#2dd4bf" stop-opacity=".05"/>
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="160" fill="url(#g1)"/>
+                <!-- Grid lines -->
+                <line x1="0" y1="40" x2="480" y2="40" stroke="#22d3ee" stroke-opacity=".07" stroke-width="1"/>
+                <line x1="0" y1="80" x2="480" y2="80" stroke="#22d3ee" stroke-opacity=".07" stroke-width="1"/>
+                <line x1="0" y1="120" x2="480" y2="120" stroke="#22d3ee" stroke-opacity=".07" stroke-width="1"/>
+                <!-- Neckline (dashed) -->
+                <line x1="20" y1="90" x2="460" y2="90" stroke="#b4c2d6" stroke-width="1.5" stroke-dasharray="6 5" opacity=".5"/>
+                <!-- Price chart -->
+                <polyline points="20,120 80,80 140,40 200,80 260,30 320,80 380,45 440,110" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Double top markers -->
+                <circle cx="140" cy="40" r="5" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+                <circle cx="260" cy="30" r="5" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+                <!-- Entry / TP / SL labels -->
+                <text x="420" y="78" fill="#22d3ee" font-size="9" font-family="monospace" opacity=".7">TP</text>
+                <text x="420" y="98" fill="#b4c2d6" font-size="9" font-family="monospace" opacity=".7">Entry</text>
+                <text x="420" y="118" fill="#f87171" font-size="9" font-family="monospace" opacity=".7">SL</text>
+              </svg>
+              <div class="project-number" aria-hidden="true">01</div>
+            </div>
+            <div class="project-content">
+              <div class="project-header">
+                <div>
+                  <span class="project-category" data-en="Financial AI · Machine Learning" data-fr="IA financière · Apprentissage automatique">Financial AI · Machine Learning</span>
+                  <h3 id="proj1-title">TradeMind AI</h3>
+                </div>
+                <div class="project-links">
+                  <a class="btn btn-small btn-icon" aria-label="GitHub repository for TradeMind AI (coming soon)" tabindex="-1" aria-disabled="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                    GitHub
+                  </a>
+                </div>
+              </div>
+
+              <p class="project-desc" data-en="An intelligent platform for detecting and analysing classic technical chart patterns in financial markets. The system automates pattern recognition and risk calculation, reducing manual analysis time for traders." data-fr="Une plateforme intelligente de détection et d'analyse des figures chartistes classiques sur les marchés financiers. Le système automatise la reconnaissance des figures et le calcul du risque.">
+                An intelligent platform for detecting and analysing classic technical
+                chart patterns in financial markets. The system automates pattern
+                recognition and risk calculation, reducing manual analysis time for
+                traders.
+              </p>
+
+              <div class="project-problem">
+                <span class="problem-label" data-en="Problem addressed" data-fr="Problème résolu">Problem addressed</span>
+                <p data-en="Manual identification of trading patterns is time-consuming and error-prone. TradeMind AI automates this process by detecting Double Top and Double Bottom formations and calculating trade parameters programmatically." data-fr="L'identification manuelle des figures de trading est fastidieuse et sujette aux erreurs. TradeMind AI automatise ce processus en détectant les figures Double Top et Double Bottom et en calculant les paramètres de trading.">Manual identification of trading patterns is time-consuming and error-prone. TradeMind AI automates this process by detecting Double Top and Double Bottom formations and calculating trade parameters programmatically.</p>
+              </div>
+
+              <div class="project-features">
+                <span class="features-label" data-en="Key features" data-fr="Fonctionnalités clés">Key features</span>
+                <ul class="feature-list">
+                  <li data-en="Automatic detection of Double Top and Double Bottom chart patterns" data-fr="Détection automatique des figures Double Top et Double Bottom">Automatic detection of Double Top and Double Bottom chart patterns</li>
+                  <li data-en="Neckline breakout and retest monitoring" data-fr="Surveillance des cassures et retests de la ligne de cou">Neckline breakout and retest monitoring</li>
+                  <li data-en="Automatic calculation of Entry Point, Stop Loss and Take Profit using Fibonacci levels" data-fr="Calcul automatique du Point d'Entrée, Stop Loss et Take Profit via les niveaux Fibonacci">Automatic calculation of Entry Point, Stop Loss and Take Profit using Fibonacci levels</li>
+                  <li data-en="Performance statistics and historical pattern tracking" data-fr="Statistiques de performance et suivi historique des figures">Performance statistics and historical pattern tracking</li>
+                </ul>
+              </div>
+
+              <div class="project-footer">
+                <span class="tech-label" data-en="Technologies" data-fr="Technologies">Technologies</span>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>Python</li>
+                  <li>Pandas</li>
+                  <li>Matplotlib</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 — Job Analyzer -->
+          <article class="project-card reveal" aria-labelledby="proj2-title">
+            <div class="project-visual" aria-hidden="true">
+              <svg class="project-art" viewBox="0 0 480 160">
+                <defs>
+                  <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#2dd4bf" stop-opacity=".12"/>
+                    <stop offset="100%" stop-color="#22d3ee" stop-opacity=".04"/>
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="160" fill="url(#g2)"/>
+                <!-- Bars -->
+                <rect x="50"  y="120" width="38" height="30"  rx="4" fill="#22d3ee" opacity=".25"/>
+                <rect x="110" y="90"  width="38" height="60"  rx="4" fill="#22d3ee" opacity=".35"/>
+                <rect x="170" y="60"  width="38" height="90"  rx="4" fill="#22d3ee" opacity=".50"/>
+                <rect x="230" y="30"  width="38" height="120" rx="4" fill="#22d3ee" opacity=".70"/>
+                <rect x="290" y="50"  width="38" height="100" rx="4" fill="#2dd4bf" opacity=".60"/>
+                <rect x="350" y="75"  width="38" height="75"  rx="4" fill="#2dd4bf" opacity=".45"/>
+                <rect x="410" y="100" width="38" height="50"  rx="4" fill="#2dd4bf" opacity=".30"/>
+                <!-- Trend line -->
+                <polyline points="69,120 129,90 189,60 249,30 309,50 369,75 429,100" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="4 3" opacity=".5"/>
+                <!-- Labels -->
+                <text x="52"  y="118" fill="#b4c2d6" font-size="8" font-family="monospace">Python</text>
+                <text x="112" y="88"  fill="#b4c2d6" font-size="8" font-family="monospace">SQL</text>
+                <text x="172" y="58"  fill="#b4c2d6" font-size="8" font-family="monospace">ML</text>
+                <text x="232" y="28"  fill="#22d3ee" font-size="8" font-family="monospace" font-weight="bold">DS</text>
+                <text x="292" y="48"  fill="#b4c2d6" font-size="8" font-family="monospace">Java</text>
+                <text x="352" y="73"  fill="#b4c2d6" font-size="8" font-family="monospace">PHP</text>
+                <text x="412" y="98"  fill="#b4c2d6" font-size="8" font-family="monospace">Web</text>
+              </svg>
+              <div class="project-number" aria-hidden="true">02</div>
+            </div>
+            <div class="project-content">
+              <div class="project-header">
+                <div>
+                  <span class="project-category" data-en="Data Analytics · NLP" data-fr="Analyse de données · TAL">Data Analytics · NLP</span>
+                  <h3 id="proj2-title">Job Analyzer</h3>
+                </div>
+                <div class="project-links">
+                  <a class="btn btn-small btn-icon" aria-label="GitHub repository for Job Analyzer (coming soon)" tabindex="-1" aria-disabled="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                    GitHub
+                  </a>
+                </div>
+              </div>
+
+              <p class="project-desc" data-en="A data-driven job market analysis system that processes job postings to identify the most in-demand technical skills and visualise recruitment trends across the technology sector." data-fr="Un système d'analyse du marché de l'emploi basé sur les données, qui traite les offres d'emploi pour identifier les compétences techniques les plus demandées et visualiser les tendances de recrutement.">
+                A data-driven job market analysis system that processes job
+                postings to identify the most in-demand technical skills and
+                visualise recruitment trends across the technology sector.
+              </p>
+
+              <div class="project-problem">
+                <span class="problem-label" data-en="Problem addressed" data-fr="Problème résolu">Problem addressed</span>
+                <p data-en="Job seekers and educators often lack visibility into which technical skills employers actually demand. This project aggregates and analyses job postings to surface those insights clearly." data-fr="Les demandeurs d'emploi et les formateurs manquent souvent de visibilité sur les compétences réellement demandées. Ce projet agrège et analyse les offres pour faire ressortir ces insights clairement.">Job seekers and educators often lack visibility into which technical skills employers actually demand. This project aggregates and analyses job postings to surface those insights clearly.</p>
+              </div>
+
+              <div class="project-features">
+                <span class="features-label" data-en="Key features" data-fr="Fonctionnalités clés">Key features</span>
+                <ul class="feature-list">
+                  <li data-en="Collection and processing of job posting data" data-fr="Collecte et traitement des données d'offres d'emploi">Collection and processing of job posting data</li>
+                  <li data-en="Identification and ranking of the most in-demand technical skills" data-fr="Identification et classement des compétences techniques les plus demandées">Identification and ranking of the most in-demand technical skills</li>
+                  <li data-en="Visualisation of results to surface recruitment trends" data-fr="Visualisation des résultats pour faire ressortir les tendances de recrutement">Visualisation of results to surface recruitment trends</li>
+                </ul>
+              </div>
+
+              <div class="project-footer">
+                <span class="tech-label" data-en="Technologies" data-fr="Technologies">Technologies</span>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>Python</li>
+                  <li>Pandas</li>
+                  <li>Matplotlib</li>
+                  <li>Power BI</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 — Smart Absence Management System -->
+          <article class="project-card reveal" aria-labelledby="proj3-title">
+            <div class="project-visual" aria-hidden="true">
+              <svg class="project-art" viewBox="0 0 480 160">
+                <defs>
+                  <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#22d3ee" stop-opacity=".10"/>
+                    <stop offset="100%" stop-color="#2dd4bf" stop-opacity=".03"/>
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="160" fill="url(#g3)"/>
+                <!-- Calendar frame -->
+                <rect x="140" y="20" width="200" height="130" rx="10" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".5"/>
+                <rect x="140" y="20" width="200" height="32" rx="10" fill="#22d3ee" opacity=".1"/>
+                <line x1="140" y1="52" x2="340" y2="52" stroke="#22d3ee" stroke-width="1" opacity=".3"/>
+                <!-- Header text sim -->
+                <text x="220" y="41" fill="#22d3ee" font-size="10" font-family="monospace" text-anchor="middle">ATTENDANCE</text>
+                <!-- Day grid -->
+                <rect x="155" y="62" width="22" height="16" rx="3" fill="#22d3ee" opacity=".2"/>
+                <rect x="183" y="62" width="22" height="16" rx="3" fill="#2dd4bf" opacity=".35"/>
+                <rect x="211" y="62" width="22" height="16" rx="3" fill="#22d3ee" opacity=".2"/>
+                <rect x="239" y="62" width="22" height="16" rx="3" fill="#f87171" opacity=".4"/>
+                <rect x="267" y="62" width="22" height="16" rx="3" fill="#22d3ee" opacity=".2"/>
+                <rect x="295" y="62" width="22" height="16" rx="3" fill="#2dd4bf" opacity=".35"/>
+                <rect x="155" y="84" width="22" height="16" rx="3" fill="#2dd4bf" opacity=".35"/>
+                <rect x="183" y="84" width="22" height="16" rx="3" fill="#22d3ee" opacity=".2"/>
+                <rect x="211" y="84" width="22" height="16" rx="3" fill="#f87171" opacity=".4"/>
+                <rect x="239" y="84" width="22" height="16" rx="3" fill="#22d3ee" opacity=".2"/>
+                <rect x="267" y="84" width="22" height="16" rx="3" fill="#22d3ee" opacity=".2"/>
+                <rect x="295" y="84" width="22" height="16" rx="3" fill="#2dd4bf" opacity=".35"/>
+                <!-- Legend -->
+                <rect x="155" y="118" width="10" height="10" rx="2" fill="#2dd4bf" opacity=".6"/>
+                <text x="170" y="127" fill="#b4c2d6" font-size="8" font-family="monospace">Present</text>
+                <rect x="220" y="118" width="10" height="10" rx="2" fill="#f87171" opacity=".6"/>
+                <text x="235" y="127" fill="#b4c2d6" font-size="8" font-family="monospace">Absent</text>
+                <!-- DB icon -->
+                <ellipse cx="410" cy="90" rx="30" ry="10" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".5"/>
+                <line x1="380" y1="90" x2="380" y2="110" stroke="#22d3ee" stroke-width="1.5" opacity=".5"/>
+                <line x1="440" y1="90" x2="440" y2="110" stroke="#22d3ee" stroke-width="1.5" opacity=".5"/>
+                <ellipse cx="410" cy="110" rx="30" ry="10" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".5"/>
+                <text x="393" y="102" fill="#22d3ee" font-size="9" font-family="monospace" opacity=".6">SQLite</text>
+              </svg>
+              <div class="project-number" aria-hidden="true">03</div>
+            </div>
+            <div class="project-content">
+              <div class="project-header">
+                <div>
+                  <span class="project-category" data-en="Python · Desktop Application" data-fr="Python · Application de bureau">Python · Desktop Application</span>
+                  <h3 id="proj3-title">Smart Absence Management System</h3>
+                </div>
+                <div class="project-links">
+                  <a class="btn btn-small btn-icon" aria-label="GitHub repository for Smart Absence Management System (coming soon)" tabindex="-1" aria-disabled="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                    GitHub
+                  </a>
+                </div>
+              </div>
+
+              <p class="project-desc" data-en="A Python desktop application for managing employee attendance and absences, backed by a local SQLite database. It provides a complete CRUD interface for HR workflows without requiring external infrastructure." data-fr="Une application de bureau Python pour gérer les présences et absences des employés, adossée à une base de données SQLite locale. Elle offre une interface CRUD complète pour les flux RH sans infrastructure externe.">
+                A Python desktop application for managing employee attendance
+                and absences, backed by a local SQLite database. It provides a
+                complete CRUD interface for HR workflows without requiring
+                external infrastructure.
+              </p>
+
+              <div class="project-problem">
+                <span class="problem-label" data-en="Problem addressed" data-fr="Problème résolu">Problem addressed</span>
+                <p data-en="Small organisations often rely on paper records or spreadsheets for absence tracking. This application centralises that process in a lightweight, offline-capable software solution." data-fr="Les petites organisations s'appuient souvent sur des dossiers papier ou des tableurs pour le suivi des absences. Cette application centralise ce processus dans une solution légère fonctionnant hors ligne.">Small organisations often rely on paper records or spreadsheets for absence tracking. This application centralises that process in a lightweight, offline-capable software solution.</p>
+              </div>
+
+              <div class="project-features">
+                <span class="features-label" data-en="Key features" data-fr="Fonctionnalités clés">Key features</span>
+                <ul class="feature-list">
+                  <li data-en="Employee and user account management" data-fr="Gestion des comptes employés et utilisateurs">Employee and user account management</li>
+                  <li data-en="Full absence recording, editing and deletion" data-fr="Enregistrement, modification et suppression complète des absences">Full absence recording, editing and deletion</li>
+                  <li data-en="Persistent data storage using SQLite" data-fr="Stockage persistant des données via SQLite">Persistent data storage using SQLite</li>
+                </ul>
+              </div>
+
+              <div class="project-footer">
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>Python</li>
+                  <li>SQLite</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 — PredictIQ – OCP -->
+          <article class="project-card reveal" aria-labelledby="proj4-title">
+            <div class="project-visual" aria-hidden="true">
+              <svg class="project-art" viewBox="0 0 480 160">
+                <defs>
+                  <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#22d3ee" stop-opacity=".12"/>
+                    <stop offset="100%" stop-color="#2dd4bf" stop-opacity=".04"/>
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="160" fill="url(#g4)"/>
+                <!-- Neural network nodes -->
+                <!-- Input layer -->
+                <circle cx="70"  cy="40"  r="10" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".7"/>
+                <circle cx="70"  cy="80"  r="10" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".7"/>
+                <circle cx="70"  cy="120" r="10" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".7"/>
+                <!-- Hidden layer 1 -->
+                <circle cx="190" cy="30"  r="10" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity=".8"/>
+                <circle cx="190" cy="70"  r="10" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity=".8"/>
+                <circle cx="190" cy="110" r="10" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity=".8"/>
+                <circle cx="190" cy="145" r="10" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity=".6"/>
+                <!-- Hidden layer 2 -->
+                <circle cx="310" cy="50"  r="10" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".8"/>
+                <circle cx="310" cy="90"  r="10" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".8"/>
+                <circle cx="310" cy="130" r="10" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".6"/>
+                <!-- Output node (highlighted) -->
+                <circle cx="410" cy="80"  r="13" fill="rgba(34,211,238,0.15)" stroke="#22d3ee" stroke-width="2" opacity="1"/>
+                <!-- Connections input → hidden1 -->
+                <line x1="80"  y1="40"  x2="180" y2="30"  stroke="#22d3ee" stroke-width="1" opacity=".2"/>
+                <line x1="80"  y1="40"  x2="180" y2="70"  stroke="#22d3ee" stroke-width="1" opacity=".2"/>
+                <line x1="80"  y1="40"  x2="180" y2="110" stroke="#22d3ee" stroke-width="1" opacity=".15"/>
+                <line x1="80"  y1="80"  x2="180" y2="30"  stroke="#22d3ee" stroke-width="1" opacity=".2"/>
+                <line x1="80"  y1="80"  x2="180" y2="70"  stroke="#22d3ee" stroke-width="1" opacity=".25"/>
+                <line x1="80"  y1="80"  x2="180" y2="110" stroke="#22d3ee" stroke-width="1" opacity=".2"/>
+                <line x1="80"  y1="120" x2="180" y2="70"  stroke="#22d3ee" stroke-width="1" opacity=".15"/>
+                <line x1="80"  y1="120" x2="180" y2="110" stroke="#22d3ee" stroke-width="1" opacity=".2"/>
+                <line x1="80"  y1="120" x2="180" y2="145" stroke="#22d3ee" stroke-width="1" opacity=".2"/>
+                <!-- Connections hidden1 → hidden2 -->
+                <line x1="200" y1="30"  x2="300" y2="50"  stroke="#2dd4bf" stroke-width="1" opacity=".2"/>
+                <line x1="200" y1="70"  x2="300" y2="50"  stroke="#2dd4bf" stroke-width="1" opacity=".2"/>
+                <line x1="200" y1="70"  x2="300" y2="90"  stroke="#2dd4bf" stroke-width="1" opacity=".25"/>
+                <line x1="200" y1="110" x2="300" y2="90"  stroke="#2dd4bf" stroke-width="1" opacity=".2"/>
+                <line x1="200" y1="110" x2="300" y2="130" stroke="#2dd4bf" stroke-width="1" opacity=".2"/>
+                <line x1="200" y1="145" x2="300" y2="130" stroke="#2dd4bf" stroke-width="1" opacity=".15"/>
+                <!-- Connections hidden2 → output -->
+                <line x1="320" y1="50"  x2="397" y2="75"  stroke="#22d3ee" stroke-width="1.5" opacity=".35"/>
+                <line x1="320" y1="90"  x2="397" y2="80"  stroke="#22d3ee" stroke-width="2"   opacity=".5"/>
+                <line x1="320" y1="130" x2="397" y2="85"  stroke="#22d3ee" stroke-width="1.5" opacity=".3"/>
+                <!-- XAI label -->
+                <text x="368" y="52" fill="#2dd4bf" font-size="9" font-family="monospace" opacity=".75" text-anchor="middle">XAI</text>
+                <!-- Project number -->
+              </svg>
+              <div class="project-number" aria-hidden="true">04</div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-header">
+                <div>
+                  <span class="project-category" data-en="Artificial Intelligence · Machine Learning · Explainable AI" data-fr="Intelligence Artificielle · Apprentissage automatique · IA Explicable">Artificial Intelligence · Machine Learning · Explainable AI</span>
+                  <h3 id="proj4-title">PredictIQ – OCP</h3>
+                </div>
+                <div class="project-links">
+                  <a class="btn btn-small btn-icon"
+                     href="https://github.com/salmazartouni/predictiq-ocp-s"
+                     target="_blank"
+                     rel="noopener noreferrer"
+                     aria-label="View PredictIQ – OCP on GitHub">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                    GitHub
+                  </a>
+                </div>
+              </div>
+
+              <p class="project-desc" data-en="An AI-powered predictive analytics system that applies machine learning to generate predictions and surface data-driven insights. Integrates Explainable AI (XAI) for model transparency and includes a chatbot interface for interactive user engagement." data-fr="Un système d'analyse prédictive alimenté par l'IA qui applique le Machine Learning pour générer des prédictions et faire ressortir des insights. Intègre l'IA Explicable (XAI) pour la transparence des modèles et inclut une interface chatbot.">
+                An AI-powered predictive analytics system that applies machine
+                learning to generate predictions and surface data-driven
+                insights. Integrates Explainable AI (XAI) for model
+                transparency and includes a chatbot interface for interactive
+                user engagement.
+              </p>
+
+              <div class="project-problem">
+                <span class="problem-label" data-en="Problem addressed" data-fr="Problème résolu">Problem addressed</span>
+                <p data-en="Machine learning models often behave as black boxes, making their predictions difficult to trust or audit. PredictIQ combines predictive accuracy with XAI techniques to make model outputs interpretable and actionable." data-fr="Les modèles de ML se comportent souvent comme des boîtes noires, rendant leurs prédictions difficiles à faire confiance. PredictIQ combine précision prédictive et techniques XAI pour rendre les sorties interprétables.">Machine learning models often behave as black boxes, making their predictions difficult to trust or audit. PredictIQ combines predictive accuracy with XAI techniques to make model outputs interpretable and actionable.</p>
+              </div>
+
+              <div class="project-features">
+                <span class="features-label" data-en="Key features" data-fr="Fonctionnalités clés">Key features</span>
+                <ul class="feature-list">
+                  <li data-en="Machine Learning-based predictive analysis" data-fr="Analyse prédictive basée sur le Machine Learning">Machine Learning-based predictive analysis</li>
+                  <li data-en="Explainable AI (XAI) for model interpretability" data-fr="IA Explicable (XAI) pour l'interprétabilité des modèles">Explainable AI (XAI) for model interpretability</li>
+                  <li data-en="Interactive chatbot interface for user queries" data-fr="Interface chatbot interactive pour les requêtes utilisateur">Interactive chatbot interface for user queries</li>
+                  <li data-en="Data-driven insights and prediction reporting" data-fr="Insights basés sur les données et rapports de prédiction">Data-driven insights and prediction reporting</li>
+                </ul>
+              </div>
+
+              <div class="project-footer">
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>Python</li>
+                  <li>Machine Learning</li>
+                  <li>Explainable AI (XAI)</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section class="section section-alt" id="education" aria-labelledby="education-title">
+      <div class="container narrow">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-en="Education" data-fr="Formation">Education</p>
+          <h2 id="education-title" data-en="Academic background" data-fr="Parcours académique">Academic background</h2>
+        </div>
+
+        <ol class="timeline" aria-label="Academic timeline">
+          <li class="timeline-item reveal">
+            <div class="card edu-card">
+              <div class="edu-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z"/><path d="M6 12v5c3.33 1.67 8.67 1.67 12 0v-5"/></svg>
+              </div>
+              <div class="edu-content">
+                <span class="timeline-type" data-en="Bachelor's Degree" data-fr="Licence">Bachelor's Degree</span>
+                <h3>Data Science and Intelligent Systems</h3>
+                <p data-en="University-level programme covering data science methodologies, machine learning, intelligent systems design, and applied AI. Bridges mathematical foundations with practical engineering." data-fr="Programme universitaire couvrant les méthodologies de science des données, le Machine Learning, la conception de systèmes intelligents et l'IA appliquée. Relie les fondements mathématiques à l'ingénierie pratique.">University-level programme covering data science methodologies, machine learning, intelligent systems design, and applied AI. Bridges mathematical foundations with practical engineering.</p>
+                <ul class="tag-list edu-tags">
+                  <li>Data Science</li>
+                  <li>Machine Learning</li>
+                  <li>Intelligent Systems</li>
+                  <li>Python</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="card edu-card">
+              <div class="edu-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </div>
+              <div class="edu-content">
+                <span class="timeline-type" data-en="Higher Technician Certificate (BTS)" data-fr="Brevet de Technicien Supérieur (BTS)">Higher Technician Certificate (BTS)</span>
+                <h3>Information Systems Development</h3>
+                <p data-en="Technical programme focused on the analysis, design and development of information systems. Covers software engineering, database management, and web application development." data-fr="Programme technique axé sur l'analyse, la conception et le développement de systèmes d'information. Couvre le génie logiciel, la gestion de bases de données et le développement d'applications web.">Technical programme focused on the analysis, design and development of information systems. Covers software engineering, database management, and web application development.</p>
+                <ul class="tag-list edu-tags">
+                  <li data-en="Software Development" data-fr="Développement logiciel">Software Development</li>
+                  <li data-en="Databases" data-fr="Bases de données">Databases</li>
+                  <li data-en="Web Development" data-fr="Développement web">Web Development</li>
+                  <li>Java</li>
+                  <li>PHP</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS ================= -->
+    <!--
+      HOW TO ADD A NEW CERTIFICATION:
+      Copy one <article class="cert-card reveal"> block below,
+      paste it inside the .cert-grid div, and fill in the details.
+      Set class="cert-status cert-status--pending" for in-progress courses.
+    -->
+    <section class="section section-alt" id="certifications" aria-labelledby="certifications-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-en="Certifications &amp; Professional Development" data-fr="Certifications &amp; Développement professionnel">Certifications &amp; Professional Development</p>
+          <h2 id="certifications-title" data-en="Courses &amp; credentials" data-fr="Cours &amp; accréditations">Courses &amp; credentials</h2>
+          <p class="section-desc" data-en="Independent learning that complements my academic background in data science and AI." data-fr="Apprentissage indépendant qui complète mon parcours académique en science des données et IA.">Independent learning that complements my academic background in data science and AI.</p>
+        </div>
+
+        <div class="cert-grid">
+
+          <!-- ── Kaggle · Feature Engineering ── -->
+          <article class="cert-card reveal" aria-labelledby="cert1-title">
+            <div class="cert-header">
+              <div class="cert-platform-badge cert-platform-badge--kaggle">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20">
+                  <path d="M18.828 23.998h-3.635l-5.9-7.618-1.68 1.646v5.972H4.5V.002h3.113v13.78l7.258-7.126h3.86l-7.014 6.834 7.111 10.508z"/>
+                </svg>
+              </div>
+              <div class="cert-meta">
+                <span class="cert-platform">Kaggle</span>
+                <span class="cert-status cert-status--done" data-en="Completed" data-fr="Terminé">Completed</span>
+              </div>
+            </div>
+
+            <h3 id="cert1-title" class="cert-title">Feature Engineering</h3>
+            <p class="cert-desc" data-en="Hands-on course covering techniques to create, transform, and select features that improve machine learning model performance." data-fr="Cours pratique couvrant les techniques de création, transformation et sélection de features pour améliorer les performances des modèles de ML.">
+              Hands-on course covering techniques to create, transform, and
+              select features that improve machine learning model performance.
+            </p>
+
+            <div class="cert-footer">
+              <ul class="tag-list">
+                <li>Machine Learning</li>
+                <li>Python</li>
+                <li data-en="Data Processing" data-fr="Traitement des données">Data Processing</li>
+              </ul>
+              <div class="cert-footer-row">
+                <span class="cert-date">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                  November 2026
+                </span>
+                <a class="btn btn-small cert-btn"
+                   href="https://www.kaggle.com/learn/certification/salmazartouni/feature-engineering"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="View Feature Engineering certificate on Kaggle">
+                  <span data-en="View Certificate ↗" data-fr="Voir le certificat ↗">View Certificate ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── Kaggle · Intermediate Machine Learning ── -->
+          <article class="cert-card reveal" aria-labelledby="cert2-title">
+            <div class="cert-header">
+              <div class="cert-platform-badge cert-platform-badge--kaggle">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20">
+                  <path d="M18.828 23.998h-3.635l-5.9-7.618-1.68 1.646v5.972H4.5V.002h3.113v13.78l7.258-7.126h3.86l-7.014 6.834 7.111 10.508z"/>
+                </svg>
+              </div>
+              <div class="cert-meta">
+                <span class="cert-platform">Kaggle</span>
+                <span class="cert-status cert-status--done" data-en="Completed" data-fr="Terminé">Completed</span>
+              </div>
+            </div>
+
+            <h3 id="cert2-title" class="cert-title">Intermediate Machine Learning</h3>
+            <p class="cert-desc" data-en="Intermediate-level course covering missing values, categorical variables, pipelines, cross-validation, and ensemble methods including XGBoost." data-fr="Cours de niveau intermédiaire couvrant les valeurs manquantes, variables catégorielles, pipelines, validation croisée et méthodes d'ensemble incluant XGBoost.">
+              Intermediate-level course covering missing values, categorical
+              variables, pipelines, cross-validation, and ensemble methods
+              including XGBoost.
+            </p>
+
+            <div class="cert-footer">
+              <ul class="tag-list">
+                <li>Machine Learning</li>
+                <li>XGBoost</li>
+                <li>Python</li>
+                <li>Pipelines</li>
+              </ul>
+              <div class="cert-footer-row">
+                <span class="cert-date">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                  November 2026
+                </span>
+                <a class="btn btn-small cert-btn"
+                   href="https://www.kaggle.com/learn/certification/salmazartouni/intermediate-machine-learning"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="View Intermediate Machine Learning certificate on Kaggle">
+                  <span data-en="View Certificate ↗" data-fr="Voir le certificat ↗">View Certificate ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── Add more certification cards here ── -->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow" data-en="Contact" data-fr="Contact">Contact</p>
+          <h2 id="contact-title" data-en="Let's get in touch" data-fr="Prenons contact">Let's get in touch</h2>
+          <p data-en="Interested in discussing an internship, an entry-level opportunity, or one of my projects? I would be glad to hear from you." data-fr="Intéressé(e) pour discuter d'un stage, d'un poste d'entrée ou de l'un de mes projets ? Je serais ravie d'avoir de vos nouvelles.">
+            Interested in discussing an internship, an entry-level opportunity,
+            or one of my projects? I would be glad to hear from you.
+          </p>
+
+          <ul class="contact-list" aria-label="Contact information">
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <div>
+                <span class="contact-label" data-en="Email" data-fr="E-mail">Email</span>
+                <a href="mailto:zartounisalma1@gmail.com" class="contact-value">zartounisalma1@gmail.com</a>
+              </div>
+            </li>
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </span>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/salma-zartouni-506b31385/" target="_blank" rel="noopener noreferrer" class="contact-value">Salma Zartouni ↗</a>
+              </div>
+            </li>
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </span>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/zartounisalma1-hue" target="_blank" rel="noopener noreferrer" class="contact-value">zartounisalma1-hue ↗</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="card contact-form reveal" id="contactForm"
+              action="mailto:zartounisalma1@gmail.com" method="post" enctype="text/plain"
+              novalidate>
+          <div class="field">
+            <label for="name" data-en="Full Name" data-fr="Nom complet">Full Name</label>
+            <input type="text" id="name" name="name" autocomplete="name"
+                   placeholder="Your name"
+                   data-en-placeholder="Your name"
+                   data-fr-placeholder="Votre nom" required>
+          </div>
+          <div class="field">
+            <label for="email" data-en="Email Address" data-fr="Adresse e-mail">Email Address</label>
+            <input type="email" id="email" name="email" autocomplete="email"
+                   placeholder="your@email.com"
+                   data-en-placeholder="your@email.com"
+                   data-fr-placeholder="votre@email.com" required>
+          </div>
+          <div class="field">
+            <label for="subject" data-en="Subject" data-fr="Objet">Subject</label>
+            <input type="text" id="subject" name="subject"
+                   placeholder="Internship opportunity / Project question"
+                   data-en-placeholder="Internship opportunity / Project question"
+                   data-fr-placeholder="Opportunité de stage / Question sur un projet" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5"
+                      placeholder="Tell me more..."
+                      data-en-placeholder="Tell me more..."
+                      data-fr-placeholder="Dites-moi en plus..." required></textarea>
+          </div>
+          <button class="btn btn-primary btn-full" type="submit">
+            <span data-en="Send Message" data-fr="Envoyer le message">Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <p class="form-note" data-en="Your email client will open to complete sending." data-fr="Votre client e-mail s'ouvrira pour finaliser l'envoi.">Your email client will open to complete sending.</p>
+          <p class="form-status" id="formStatus" aria-live="polite" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo-mark" aria-hidden="true">SZ</span>
+        <div>
+          <p class="footer-name">Salma Zartouni</p>
+          <p class="footer-tagline" data-en="Data Science &amp; Artificial Intelligence" data-fr="Science des Données &amp; Intelligence Artificielle">Data Science &amp; Artificial Intelligence</p>
+        </div>
+      </div>
+
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav">
+          <li><a href="#about" data-en="About" data-fr="À propos">About</a></li>
+          <li><a href="#skills" data-en="Skills" data-fr="Compétences">Skills</a></li>
+          <li><a href="#projects" data-en="Projects" data-fr="Projets">Projects</a></li>
+          <li><a href="#education" data-en="Education" data-fr="Formation">Education</a></li>
+          <li><a href="#certifications" data-en="Certifications" data-fr="Certifications">Certifications</a></li>
+          <li><a href="#contact" data-en="Contact" data-fr="Contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <ul class="social-links footer-social" aria-label="Social profiles">
+        <li><a href="https://github.com/zartounisalma1-hue" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a></li>
+        <li><a href="https://www.linkedin.com/in/salma-zartouni-506b31385/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a></li>
+        <li><a href="mailto:zartounisalma1@gmail.com" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a></li>
+      </ul>
+
+      <p class="copyright" id="copyright-text">© <span id="year">2026</span> Salma Zartouni. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
